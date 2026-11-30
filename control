@@ -1,0 +1,9 @@
+Package: com.oxyrv.legacyvcam
+Name: LegacyVCam
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Virtual camera tweak for legacy iOS devices.
+Maintainer: oxyrv
+Author: oxyrv
+Section: Tweaks
+Depends: firmware (>= 12.0)
