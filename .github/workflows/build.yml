@@ -16,7 +16,7 @@ jobs:
       - name: Install build dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential clang curl git make perl python3 rsync unzip xz-utils
+          sudo apt-get install -y build-essential clang curl git make perl python3 rsync unzip xz-utils fakeroot dpkg-dev
 
       - name: Install Theos
         run: |
@@ -26,7 +26,6 @@ jobs:
           mv "$RUNNER_TEMP/theos-sdks" "$HOME/theos/sdks"
           echo "THEOS=$HOME/theos" >> "$GITHUB_ENV"
           echo "$HOME/theos/bin" >> "$GITHUB_PATH"
-          "$HOME/theos/bin/install_toolchain.sh"
 
       - name: Build Debian package
         run: |
